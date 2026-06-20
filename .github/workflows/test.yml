@@ -1,0 +1,15 @@
+name: Assignment Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: 22f2001139@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
